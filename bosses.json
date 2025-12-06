@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "key": "sr_gramafone",
+    "name": "Sr. Gramafone",
+    "arena": "Estúdio do Som"
+  },
+  {
+    "id": 2,
+    "key": "madame_gardenia",
+    "name": "Madame Gardênia",
+    "arena": "Jardins da Flor-Real"
+  },
+  {
+    "id": 3,
+    "key": "capitao_enferrujado",
+    "name": "Capitão Enferrujado",
+    "arena": "Portos de Lata"
+  },
+  {
+    "id": 4,
+    "key": "dr_marionete",
+    "name": "Dr. Marionete",
+    "arena": "Teatro das Sombras"
+  },
+  {
+    "id": 5,
+    "key": "sumo_kintaro",
+    "name": "Sumo-Sapo Kintaro",
+    "arena": "Pântanos do Trovão"
+  },
+  {
+    "id": 6,
+    "key": "duque_nebuloso",
+    "name": "Duque Nebuloso",
+    "arena": "Cidadela Nebulosa"
+  },
+  {
+    "id": 7,
+    "key": "rainha_gelidra",
+    "name": "Rainha Gelidra",
+    "arena": "Pico Gélido"
+  },
+  {
+    "id": 8,
+    "key": "lorde_voltagor",
+    "name": "Lorde Voltagor",
+    "arena": "Fábrica Voltagor"
+  },
+  {
+    "id": 9,
+    "key": "baronesa_caramela",
+    "name": "Baronesa Caramela",
+    "arena": "Condado Açucarado"
+  },
+  {
+    "id": 10,
+    "key": "irmaos_tempestade",
+    "name": "Irmãos Tempestade",
+    "arena": "Ilha das Correntes"
+  },
+  {
+    "id": 11,
+    "key": "xerife_barril",
+    "name": "Xerife Barril Seco",
+    "arena": "Planícies do Barril"
+  },
+  {
+    "id": 12,
+    "key": "professora_cronos",
+    "name": "Professora Cronos",
+    "arena": "Biblioteca Temporal"
+  },
+  {
+    "id": 13,
+    "key": "arquiscrito",
+    "name": "Arquiscrito",
+    "arena": "Núcleo do Livro"
+  }
+]
